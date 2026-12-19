@@ -153,6 +153,10 @@ This project is developed by:
   </tr>
 </table>
 
+**Azizul Abedin Azmi** (Lead Developer; led development, testing, UI and report): [![GitHub](https://img.shields.io/badge/GitHub-Azizul%20Abedin%20Azmi-181717?logo=github&logoColor=white)](https://github.com/azizulabedinazmi) [![ORCID](https://img.shields.io/badge/ORCID-0009--0003--5269--6900-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0003-5269-6900)
+
+**Tanzila Afrin** (Developer; testing, UI and report): [![GitHub](https://img.shields.io/badge/GitHub-Tanzila%20Afrin-181717?logo=github&logoColor=white)](https://github.com/Tanzila-Afrin) [![ORCID](https://img.shields.io/badge/ORCID-0009--0007--9724--662X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0007-9724-662X)
+
 We are a team of passionate developers who love creating clean, open-source tools.
 
 Check out our [contributors](https://github.com/azizulabedinazmi/pocket-calendar/graphs/contributors) ❤️
