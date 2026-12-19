@@ -143,13 +143,6 @@ This project is developed by:
         <br>
         <small>Developer</small>
       </td>
-    <td style="padding: 1rem;">
-      <img src="https://github.com/isratjahan829.png" width="100" style="border-radius: 50%;">
-      <br><br>
-      <a href="https://github.com/isratjahan829">Ishrat Jahan</a>
-      <br>
-      <small>Developer</small>
-    </td>
   </tr>
 </table>
 
